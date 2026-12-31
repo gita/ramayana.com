@@ -39,6 +39,10 @@ const moreHi = [
   { label: "सहायता", href: "/support" },
 ];
 
+/** The foundation is in India, but build servers run on UTC. */
+const currentYear = () =>
+  new Intl.DateTimeFormat("en", { year: "numeric", timeZone: "Asia/Kolkata" }).format(new Date());
+
 export function SiteFooter() {
   const path = usePathname();
   const hi = path === "/hi" || path.startsWith("/hi/");
@@ -62,7 +66,7 @@ export function SiteFooter() {
           </ul>
         </nav>
         <p className="mt-10 text-[0.875rem] text-white/60">
-          © {new Date().getFullYear()} <a href={site.foundation.url} target="_blank" rel="noopener" className="hover:text-white">{site.foundation.name}</a>
+          © {currentYear()} <a href={site.foundation.url} target="_blank" rel="noopener" className="hover:text-white">{site.foundation.name}</a>
         </p>
       </div>
     </footer>
