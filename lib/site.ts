@@ -25,7 +25,7 @@ export const site = {
       "https://gitapressbookshop.in/?route=product/category&language=en-gb&path=83",
     home: "https://gitapress.org",
   },
-  contact: "contact@bhagavadgita.io",
+  contact: "contact@vedvyas.com",
   indexNowKey: "07b923ade2fa10960745ae1211116197",
 } as const;
 

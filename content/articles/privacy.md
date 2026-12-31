@@ -41,4 +41,4 @@ If a future version adds an optional account or anything else that handles perso
 
 ## Contact
 
-Questions about privacy: contact@bhagavadgita.io.
+Questions about privacy: contact@vedvyas.com.

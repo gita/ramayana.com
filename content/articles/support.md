@@ -1,6 +1,6 @@
 # Support
 
-Write to contact@bhagavadgita.io and a person will reply. For the app, please tell us your phone model and what you were reading. For the website, the page address and what you expected to see is enough.
+Write to contact@vedvyas.com and a person will reply. For the app, please tell us your phone model and what you were reading. For the website, the page address and what you expected to see is enough.
 
 ## Reporting an error in the text
 
